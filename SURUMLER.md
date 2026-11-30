@@ -504,3 +504,16 @@ Aktivite özetinde faturalanacak ve onay bekleyen saat düzeltildi; aktivite tab
 | C094 commit'i (`git log --grep=C094`) | C094 | Sürüm v0.11.7 Bohr — **`v0.11.7` etiketi bu commit üzerinde** |
 
 - Test edildi: geçici veritabanında 230 / 264 örneği, filtre, farklı faturalanacak danışman, onay sonrası toplamlar; 1280 ve 1366 piksel genişlik. Test edilmedi: canlıdaki gerçek veri, ekip lideri ve personel rolüyle giriş, 901-1279 piksel arası.
+
+---
+
+## v0.11.8 Bohr — 30 Kasım 2026
+
+Aktivite özeti onay listesinin üstünde; uzun listeler bilgisayarda kendi içinde kayar.
+
+| Commit | Kayıt | Ne |
+|---|---|---|
+| `3050e95` | C096 | Özet üstte, uzun listeler kendi içinde kayar |
+| C097 commit'i (`git log --grep=C097`) | C097 | Sürüm v0.11.8 Bohr — **`v0.11.8` etiketi bu commit üzerinde** |
+
+- Test edildi: 905 bekleyen kayıtla yönetici, ekip lideri ve personel; telefonda yönetici. Test edilmedi: canlıdaki gerçek veri.

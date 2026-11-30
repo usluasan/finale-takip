@@ -402,3 +402,6 @@ Yeni degisiklikler EN ALTA eklenir.
     v0.11.7'deki satir duzeni onu daha da asagi itmisti. Artik filtrelerin hemen altinda.
   - Bilgisayarda onay listesi ve kayit listesi kendi icinde kayar, basliklari sabit durur.
     Bir kaydi onaylayinca liste basa donmez.
+
+[30 Kasim] Surum v0.11.8 Bohr
+  - Bu duzeltmeyle surum v0.11.8 oldu. Canli sisteme henuz kurulmadi.
