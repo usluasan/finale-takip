@@ -392,3 +392,7 @@ Yeni degisiklikler EN ALTA eklenir.
 
 [30 Kasim] Surum v0.11.7 Bohr
   - Bu iki degisiklikle surum v0.11.7 oldu. Canli sisteme henuz kurulmadi.
+
+[30 Kasim] v0.11.7 canlida
+  - Faturalanacak saat duzeltmesi ve ekrana sigan tablolar canli sistemde. Oncesinde veri yedegi
+    alindi ve dogrulandi; uygulama yaklasik 9 saniye kapali kaldi.
