@@ -385,3 +385,7 @@ Yeni degisiklikler EN ALTA eklenir.
     tablosunda. Kartin altinda calisilan saat ayrica yazar.
   - Faturalanacak danisman farkliysa bekleyen saat de o danismana yazilir.
   - Fatura taslagi hesabi degismedi, zaten dogruydu.
+
+[30 Kasim] Aktivite tablolari ekrana sigiyor
+  - Bilgisayarda dort aktivite tablosu yana kaydirmadan gorunur; uzun metinler alt satira gecer,
+    dugmeler alt alta durur. Telefonda tablolar eskisi gibi yana kaydirilir.
