@@ -491,3 +491,16 @@ Masraf sekmesinde filtreli "Excel'e aktar".
 
 - Test edildi: yerel test sunucusunda muhasebeci test kullanıcısıyla (tüm aylar, ay süzgeci, genel dışa aktarım değişmedi). Test edilmedi: canlıda gerçek muhasebeci hesabıyla, telefonda.
 
+---
+
+## v0.11.7 Bohr — 30 Kasım 2026
+
+Aktivite özetinde faturalanacak ve onay bekleyen saat düzeltildi; aktivite tabloları bilgisayar ekranına sığar.
+
+| Commit | Kayıt | Ne |
+|---|---|---|
+| `e6e2e09` | C092 | Özet kartları, danışman ve Faturalama tablosunda faturalanacak saat |
+| `40cce9e` | C093 | Aktivite tabloları ekrana sığar |
+| C094 commit'i (`git log --grep=C094`) | C094 | Sürüm v0.11.7 Bohr — **`v0.11.7` etiketi bu commit üzerinde** |
+
+- Test edildi: geçici veritabanında 230 / 264 örneği, filtre, farklı faturalanacak danışman, onay sonrası toplamlar; 1280 ve 1366 piksel genişlik. Test edilmedi: canlıdaki gerçek veri, ekip lideri ve personel rolüyle giriş, 901-1279 piksel arası.

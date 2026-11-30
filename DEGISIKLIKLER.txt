@@ -389,3 +389,6 @@ Yeni degisiklikler EN ALTA eklenir.
 [30 Kasim] Aktivite tablolari ekrana sigiyor
   - Bilgisayarda dort aktivite tablosu yana kaydirmadan gorunur; uzun metinler alt satira gecer,
     dugmeler alt alta durur. Telefonda tablolar eskisi gibi yana kaydirilir.
+
+[30 Kasim] Surum v0.11.7 Bohr
+  - Bu iki degisiklikle surum v0.11.7 oldu. Canli sisteme henuz kurulmadi.
