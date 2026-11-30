@@ -396,3 +396,9 @@ Yeni degisiklikler EN ALTA eklenir.
 [30 Kasim] v0.11.7 canlida
   - Faturalanacak saat duzeltmesi ve ekrana sigan tablolar canli sistemde. Oncesinde veri yedegi
     alindi ve dogrulandi; uygulama yaklasik 9 saniye kapali kaldi.
+
+[30 Kasim] Duzeltme: kaybolan aktivite ozeti
+  - Ozet kartlari ve "Danismana gore" tablosu 905 kayitlik onay listesinin altinda kalmisti ve
+    v0.11.7'deki satir duzeni onu daha da asagi itmisti. Artik filtrelerin hemen altinda.
+  - Bilgisayarda onay listesi ve kayit listesi kendi icinde kayar, basliklari sabit durur.
+    Bir kaydi onaylayinca liste basa donmez.
