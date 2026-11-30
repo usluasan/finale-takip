@@ -377,3 +377,11 @@ Yeni degisiklikler EN ALTA eklenir.
 
 [11 Kasim] v0.11.6 canlida
   - Masraf sekmesindeki Excel dugmesi canli sistemde. Oncesinde veri yedegi alindi.
+
+[30 Kasim] Duzeltme: aktivite ozetinde faturalanacak saat
+  - Ustteki kart calisilan saati (230) gosteriyordu; alttaki tabloyla ayni olan faturalanacak
+    saati (264) gosterir. Kartin adi "Faturalanacak" oldu.
+  - "Onay bekleyen" de faturalanacak saat oldu: kartta, danisman tablosunda ve Faturalama
+    tablosunda. Kartin altinda calisilan saat ayrica yazar.
+  - Faturalanacak danisman farkliysa bekleyen saat de o danismana yazilir.
+  - Fatura taslagi hesabi degismedi, zaten dogruydu.
